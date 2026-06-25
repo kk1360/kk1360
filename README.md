@@ -1,3 +1,5 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Karan%20Kommireddy&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI/ML%20Engineer%20|%20Computer%20Vision%20|%20Generative%20AI&descAlignY=60"/>
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=kk1360&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
 </p>
