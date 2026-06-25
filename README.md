@@ -1,16 +1,102 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=kk1360&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
+</p>
+# 👋 Hi, I'm Karan Kommireddy
 
-<!--
-**kk1360/kk1360** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 AI/ML Engineer | Computer Vision Enthusiast | Generative AI Developer
 
-Here are some ideas to get you started:
+🎓 B.Tech Computer Science & Engineering (2023–2027)
+🏛️ SRM Institute of Science and Technology (SRMIST), Chennai, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⸻
+
+## 🧠 About Me
+
+I’m a passionate Computer Science undergraduate focused on building intelligent systems using Artificial Intelligence, Machine Learning, Computer Vision, and Generative AI.
+
+🔹 Developing AI-powered real-world applications
+🔹 Exploring Deep Learning, LLMs, and Computer Vision
+🔹 Strong interest in solving practical problems through technology
+🔹 Continuously learning and contributing to innovative projects
+
+⸻
+
+## 🛠️ Tech Stack
+
+Languages
+
+* 🐍 Python
+* ☕ Java
+* 💻 C
+* ⚙️ C++
+
+AI & Machine Learning
+
+* 🤖 Machine Learning
+* 🧠 Deep Learning
+* 👁️ Computer Vision
+* 🎯 YOLOv5
+* 🔥 PyTorch
+* 📊 TensorFlow
+* 📈 Scikit-Learn
+
+Development & Tools
+
+* ⚡ FastAPI
+* 🍃 MongoDB
+* 🌐 HTML, CSS, JavaScript
+* 🔧 Git & GitHub
+
+⸻
+
+## 🚀 Featured Projects
+
+👨‍🦯 Assistive Navigation System for the Visually Impaired
+
+AI-powered navigation system using YOLOv5, OCR, GPS, and Text-to-Speech to assist visually impaired users in real-time navigation.
+
+✨ Prompt Refiner
+
+An intelligent prompt optimization system that enhances prompt quality and improves Generative AI output accuracy and relevance.
+
+🛣️ Road Accident Risk Prediction & Safe Route Recommendation
+
+Machine learning-based system that predicts accident risk and recommends safer routes using historical and real-time data.
+
+⸻
+
+## 🌟 Currently Working On
+
+🔹 Assistive Navigation System for the Visually Impaired
+
+🔹 Prompt Refiner for Generative AI
+
+🔹 Road Accident Risk Prediction & Safe Route Recommendation
+
+_____
+
+## 🏆 Certifications
+
+🥇 SAP Certified – SAP Generative AI Developer
+
+🥇 MongoDB Certified Developer Associate (C100DEV)
+
+⸻
+
+## 📫 Connect With Me
+
+💼 LinkedIn: https://www.linkedin.com/in/karan-kommireddi-640086214
+
+💻 GitHub: https://github.com/kk1360
+
+📧 Email: postbox1360@gmail.com
+
+⸻
+
+⭐ “Building AI solutions that create real-world impact.”
+
+## 📊 GitHub Stats
+
+![Karan's GitHub stats](https://github-readme-stats.vercel.app/api?username=kk1360&show_icons=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kk1360&layout=compact)
